@@ -38,6 +38,22 @@
 
 <div align="center">
 
+### `$ ls ./projects`
+
+<table>
+  <tr><td><a href="https://github.com/SannidhiSriram-06/perimeter"><img src="./assets/proj-perimeter.svg" width="380" alt="perimeter" /></a></td><td><a href="https://github.com/SannidhiSriram-06/self-healing-microservice"><img src="./assets/proj-self-healing-microservice.svg" width="380" alt="self-healing-microservice" /></a></td></tr>
+  <tr><td><a href="https://github.com/SannidhiSriram-06/observability-fargate"><img src="./assets/proj-observability-fargate.svg" width="380" alt="observability-fargate" /></a></td><td><a href="https://github.com/SannidhiSriram-06/careermap"><img src="./assets/proj-careermap.svg" width="380" alt="careermap" /></a></td></tr>
+  <tr><td><a href="https://github.com/SannidhiSriram-06/signal-to-story"><img src="./assets/proj-signal-to-story.svg" width="380" alt="signal-to-story" /></a></td><td><a href="https://github.com/SannidhiSriram-06/identity-threat-detection-lab"><img src="./assets/proj-identity-threat-detection-lab.svg" width="380" alt="identity-threat-detection-lab" /></a></td></tr>
+</table>
+
+<sub>More on [GitHub](https://github.com/SannidhiSriram-06?tab=repositories): AI test generator on GitOps (Helm + ArgoCD), AWS compliance with Config and Security Hub, serverless bookstore on Lambda, Azure AI patient triage, KYC fraud detection on EC2.</sub>
+
+</div>
+
+---
+
+<div align="center">
+
 ### `$ cat intro.txt`
 
 <img src="./assets/intro-typing.svg" width="420" alt="Roles" />
@@ -60,17 +76,14 @@
 
 </div>
 
-| Cloud | Infrastructure as code | CI/CD and GitOps | Containers |
-|---|---|---|---|
-| ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white) | ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white) | ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white) | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) |
-| ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white) | ![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat&logo=helm&logoColor=white) | ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white) | ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white) |
-| | | ![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat&logo=argo&logoColor=white) | |
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=aws,azure,terraform,docker,kubernetes,githubactions,jenkins,python,linux,git" alt="Skill icons" />
-
-</div>
+| | |
+|---|---|
+| **cloud** | <img src="https://skillicons.dev/icons?i=aws,azure,oracle&perline=10" alt="" /> |
+| **iac** | <img src="https://skillicons.dev/icons?i=terraform,helm,bash&perline=10" alt="" /> |
+| **ci/cd + gitops** | <img src="https://skillicons.dev/icons?i=githubactions,jenkins,argocd,git&perline=10" alt="" /> |
+| **containers** | <img src="https://skillicons.dev/icons?i=docker,kubernetes&perline=10" alt="" /> |
+| **observability** | <img src="https://skillicons.dev/icons?i=prometheus,grafana&perline=10" alt="" /> |
+| **languages** | <img src="https://skillicons.dev/icons?i=python,js,linux&perline=10" alt="" /> |
 
 ---
 

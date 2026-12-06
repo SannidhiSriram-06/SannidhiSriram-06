@@ -171,9 +171,60 @@ def info_card_svg():
     return window(490, 50 + len(rows) * 26, f"{USER} ~ neofetch", "\n  ".join(lines))
 
 
+PROJECTS = [
+    # (repo, tagline lines, flow nodes, tags, accent)
+    ("perimeter", ["Self-hosted, auditable incident", "correlation and on-call intel", "for Kubernetes"],
+     ["K8s events", "Correlate", "On-call"], ["Python", "Kubernetes", "SRE"], "#58a6ff"),
+    ("self-healing-microservice", ["AWS service with four-layer", "failure recovery, Snyk-scanned", "CI on every push"],
+     ["ALB", "ASG", "Recover"], ["Terraform", "AWS", "Actions", "Snyk"], "#f0883e"),
+    ("observability-fargate", ["Prometheus + Grafana on ECS", "Fargate, provisioned with", "Terraform, real-time alerts"],
+     ["Fargate", "Prometheus", "Grafana"], ["Terraform", "AWS", "Grafana"], "#a371f7"),
+    ("careermap", ["AI-powered youth employment", "matching engine", "(Tech4Society 2026)"],
+     ["Profile", "Match", "Jobs"], ["Python", "AI", "Hackathon"], "#3fb950"),
+    ("signal-to-story", ["Raw customer feedback to", "evidence-backed user stories,", "with a human approval step"],
+     ["Feedback", "LLM", "Approve"], ["n8n", "LLM", "Python"], "#d29922"),
+    ("identity-threat-detection-lab", ["Identity threat detection lab:", "Vault JIT credentials, Wazuh", "SIEM and AWS CloudTrail"],
+     ["Vault", "CloudTrail", "Wazuh"], ["Vault", "Wazuh", "AWS"], "#f85149"),
+]
+
+
+def project_card_svg(repo, desc, nodes, tags, accent):
+    w, h = 380, 210
+    esc = lambda s: s.replace("&", "&amp;").replace("<", "&lt;")
+    body = [f'<rect x="1" y="1" width="{w - 2}" height="3" fill="{accent}"/>']
+    for i, line in enumerate(desc):
+        body.append(f'<text x="20" y="{50 + i * 18}" fill="{TEXT}" font-size="13">{esc(line)}</text>')
+    # mini flow: node boxes joined by arrows
+    bw, gap, y = 96, 30, 116
+    for i, node in enumerate(nodes):
+        x = 20 + i * (bw + gap)
+        begin = f"{0.3 + i * 0.35:.2f}s"
+        body.append(
+            f'<g opacity="0"><rect x="{x}" y="{y}" width="{bw}" height="28" rx="5" fill="none" stroke="{accent}"/>'
+            f'<text x="{x + bw / 2}" y="{y + 18}" text-anchor="middle" fill="{accent}" font-size="12">{esc(node)}</text>'
+            f'<animate attributeName="opacity" from="0" to="1" begin="{begin}" dur="0.4s" fill="freeze"/></g>'
+        )
+        if i < len(nodes) - 1:
+            body.append(
+                f'<text x="{x + bw + gap / 2}" y="{y + 18}" text-anchor="middle" fill="{MUTED}" font-size="14" opacity="0">&#8594;'
+                f'<animate attributeName="opacity" from="0" to="1" begin="{begin}" dur="0.4s" fill="freeze"/></text>'
+            )
+    tx = 20
+    for tag in tags:
+        tw = 14 + 7 * len(tag)
+        body.append(
+            f'<rect x="{tx}" y="168" width="{tw}" height="22" rx="11" fill="#161b22" stroke="{FRAME_BORDER}"/>'
+            f'<text x="{tx + tw / 2}" y="183" text-anchor="middle" fill="{MUTED}" font-size="11">{esc(tag)}</text>'
+        )
+        tx += tw + 8
+    return window(w, h, f"~/{repo}", "\n  ".join(body))
+
+
 def main():
     out = ROOT / "assets"
     out.mkdir(exist_ok=True)
+    for repo, desc, nodes, tags, accent in PROJECTS:
+        (out / f"proj-{repo}.svg").write_text(project_card_svg(repo, desc, nodes, tags, accent))
     days, total = fetch_days()
     (out / "contrib-heatmap.svg").write_text(heatmap_svg(days))
     (out / "stats-card.svg").write_text(stats_svg(days, total))
