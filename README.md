@@ -42,11 +42,11 @@
 
 <table>
   <tr><td><a href="https://github.com/SannidhiSriram-06/perimeter"><img src="./assets/proj-perimeter.svg" width="380" alt="perimeter" /></a></td><td><a href="https://github.com/SannidhiSriram-06/self-healing-microservice"><img src="./assets/proj-self-healing-microservice.svg" width="380" alt="self-healing-microservice" /></a></td></tr>
-  <tr><td><a href="https://github.com/SannidhiSriram-06/observability-fargate"><img src="./assets/proj-observability-fargate.svg" width="380" alt="observability-fargate" /></a></td><td><a href="https://github.com/SannidhiSriram-06/careermap"><img src="./assets/proj-careermap.svg" width="380" alt="careermap" /></a></td></tr>
+  <tr><td><a href="https://github.com/SannidhiSriram-06/observability-fargate"><img src="./assets/proj-observability-fargate.svg" width="380" alt="observability-fargate" /></a></td><td><a href="https://github.com/SannidhiSriram-06/ai-test-generator"><img src="./assets/proj-ai-test-generator.svg" width="380" alt="ai-test-generator" /></a></td></tr>
   <tr><td><a href="https://github.com/SannidhiSriram-06/signal-to-story"><img src="./assets/proj-signal-to-story.svg" width="380" alt="signal-to-story" /></a></td><td><a href="https://github.com/SannidhiSriram-06/identity-threat-detection-lab"><img src="./assets/proj-identity-threat-detection-lab.svg" width="380" alt="identity-threat-detection-lab" /></a></td></tr>
 </table>
 
-<sub>More on [GitHub](https://github.com/SannidhiSriram-06?tab=repositories): AI test generator on GitOps (Helm + ArgoCD), AWS compliance with Config and Security Hub, serverless bookstore on Lambda, Azure AI patient triage, KYC fraud detection on EC2.</sub>
+<sub>More on [GitHub](https://github.com/SannidhiSriram-06?tab=repositories): Helm + ArgoCD GitOps for the test generator, careermap (Tech4Society 2026), AWS compliance with Config and Security Hub, serverless bookstore on Lambda, Azure AI patient triage, KYC fraud detection on EC2.</sub>
 
 </div>
 
